@@ -1,4 +1,4 @@
-# Buổi 05 - Sắp xếp mảng
+# Buổi 05 - Sắp xếp mảng(Heap Sort)
 
 Họ tên: Phạm Nhật An
 
