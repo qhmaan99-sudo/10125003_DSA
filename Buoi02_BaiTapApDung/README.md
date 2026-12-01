@@ -56,7 +56,7 @@ Chương trình sắp xếp tăng dần bằng Bubble Sort và Selection Sort, k
 ## Cách chạy
 
 ```bash
-dotnet run --project Buoi02_ChiaDeTri
+dotnet run --project Buoi02_BaiTapApDung
 ```
 
 Ví dụ chọn Bài 2:
